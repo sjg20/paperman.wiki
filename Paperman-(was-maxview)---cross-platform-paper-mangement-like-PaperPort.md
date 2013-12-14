@@ -10,7 +10,7 @@ This is a document management program similar to PaperPort in aim. It allows sca
 
 ## Building
 
-There are packages available, but building on a Debian/Ubuntu from source should be easy:
+The packages are out of date, but building on a Debian/Ubuntu from source should be easy:
 
 Install pre-requisites:
 `apt-get install autotools-dev libqt4-dev cmake libtiff4-dev qt4-dev-tools libqt4-dev libsane-dev libpoppler-qt4-dev cmake cdbs git`
