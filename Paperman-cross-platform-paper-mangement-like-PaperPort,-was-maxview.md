@@ -19,7 +19,7 @@ Go to a fresh directory:
 `cd /some/dir`
 
 Get the source:
-`git clone git@github.com:sglass68/paperman.git`
+`git clone git://github.com/sglass68/paperman`
 
 `cd paperman`
 
@@ -29,6 +29,6 @@ Build it:
 `make`
 
 Run it:
-`./maxview /path/to/paper`
+`./paperman /path/to/paper`
 
 (not sure you need autotools-dev and cdbs)
