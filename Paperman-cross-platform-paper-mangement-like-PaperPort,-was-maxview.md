@@ -8,6 +8,10 @@ This is a document management program similar to PaperPort in aim. It allows sca
 
 ![Screenshot 2](https://a.fsdn.com/con/app/proj/maxview/screenshots/18156.jpg/182/137)
 
+## Videos
+
+[Stacking / scanning](https://drive.google.com/open?id=0B7WYZbZ9zd-3RFVZTDdZakFzYWM)
+
 ## Building
 
 The packages are out of date, but building on a Debian/Ubuntu from source should be easy:
