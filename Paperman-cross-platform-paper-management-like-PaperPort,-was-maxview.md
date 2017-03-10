@@ -2,6 +2,8 @@ This is a document management program similar to PaperPort in aim. It allows sca
 
 ## Screenshots
 
+![Showing four columns: the directory structure, the paper stacks for a directory, the pages for that stack and a close-up of one page]
+
 ![Screenshot 1](https://a.fsdn.com/con/app/proj/maxview/screenshots/63815.jpg)
 
 ![Screenshot 2](https://a.fsdn.com/con/app/proj/maxview/screenshots/63819.jpg/182/137)
