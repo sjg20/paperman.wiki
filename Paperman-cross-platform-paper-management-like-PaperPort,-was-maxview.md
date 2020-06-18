@@ -23,6 +23,9 @@ The packages are out of date, but building on a Debian/Ubuntu from source should
 Install pre-requisites:
 `apt-get install autotools-dev libqt4-dev cmake libtiff4-dev qt4-dev-tools libsane-dev libpoppler-qt4-dev cdbs g++ libpodofo-dev git`
 
+Install pre-requisites for qt5:
+`apt install autotools-dev qtbase5-dev cmake libtiff-dev qttools5-dev-tools libsane-dev libpoppler-qt5-dev cdbs g++ libpodofo-dev git`
+
 Go to a fresh directory:
 `cd /some/dir`
 
